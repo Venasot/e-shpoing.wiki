@@ -3,7 +3,7 @@ Welcome to the e-shpoing wiki!
 **Stakeholder Register ZYU**
 ======================
 
-This is a complet stakeholder register for your project . This template has been designed by Group7
+This is a complet stakeholder register for your project .
 
 Name | Title | Role |  Power | Interest | Requirement
 -------|--------|---------|---------|---------|---------|
